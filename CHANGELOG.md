@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [0.2.14] - 2026-12-26
+
+### 发布
+
+- 新增 `lip.toml`（格式 4），可通过 `lip install github.com/BeeLeap/LuckyClover-Moderation` 安装。
+- 移除旧的 `tooth.json` 包清单，依赖与模组信息统一由 `lip.toml` 声明。
+- `lip` 依赖范围声明为 LeviLamina `26.60.*` 与 iListenAttentively `>=0.18.0`，仅面向 Windows x64 服务端。
+- 原生模组继续以 GitHub Release ZIP 形式发布，`lip` 直接从版本标签读取 `lip.toml` 并下载对应附件；`LuckyClover-Moderation-API` 仍作为独立的可选脚本插件附件提供。
+
 ## [0.2.13] - 2026-11-06
 
 ### 兼容性

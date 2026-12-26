@@ -6,9 +6,21 @@
 
 普通告示牌使用 `iListenAttentively` 的 `PlayerEditSignBeforeEvent`，悬挂告示牌、书籍和铁砧使用 LeviLamina 服务端网络包入口处理。
 
+## 安装
+
+使用 lip 0.42.0 或更高版本安装原生模组（Windows x64 服务端）：
+
+```powershell
+lip install github.com/BeeLeap/LuckyClover-Moderation
+```
+
+`lip` 会从 GitHub Releases 下载 `LuckyClover-Moderation-v<版本>-win-x64.zip`，并把依赖的 `LeviLamina`（`26.60.*`）和 `iListenAttentively`（`>=0.18.0`）一并安装到服务器工作区。升级时运行 `lip update github.com/BeeLeap/LuckyClover-Moderation`。
+
+可选的 `LuckyClover-Moderation-API` 脚本桥接插件不包含在 lip 包内，仍作为独立的 GitHub Release 附件提供。
+
 ## 构建
 
-当前目标为 LeviLamina 26.60.x，依赖上游 `LiteLDev/iListenAttentively` 0.18.0 或更新版本。构建默认使用 LeviLamina 26.60.2 和对应的服务端运行数据。
+当前目标为 LeviLamina 26.60.x，依赖上游 `LiteLDev/iListenAttentively` 0.18.0 或更新版本。构建默认使用 LeviLamina 26.60.3 和对应的服务端运行数据。
 
 需要准备：
 

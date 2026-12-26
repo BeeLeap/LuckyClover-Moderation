@@ -8,5 +8,5 @@ config.json
 *.exp
 release-staging/
 releases/
-
+.lip/
 
